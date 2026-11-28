@@ -10,4 +10,8 @@
 <g fill="#080808" font-family="Arial,sans-serif" font-size="21" font-weight="600"><text x="26" y="101">Game project. Gameplay details are not listed</text><text x="26" y="127">yet.</text></g>
 
 
+<g transform="translate(593 14) scale(1.18)">
+  <path fill="#D71920" stroke="#080808" stroke-width="2" d="M-4 1 34-3l-2 36-39 2z"/>
+  <path d="M2 16q12-20 24 0Q14 33 2 16zm9 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0" fill="none" stroke="#F4F1E8" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="bevel"/>
+</g>
 </svg>

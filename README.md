@@ -16,21 +16,33 @@ I build web and mobile applications, APIs, and database-backed systems. I’m es
 <a name="project-archive"></a>
 <h2><img src="./assets/comic/archive.svg" width="100%" alt="Project archive" /></h2>
 
+<p align="center">
+  <a href="#projects-freelance"><img src="./assets/comic/jump-freelance.svg" width="31%" alt="CLIENT WORK" /></a>
+  <a href="#projects-systems"><img src="./assets/comic/jump-systems.svg" width="31%" alt="AI &amp; DATA" /></a>
+  <a href="#projects-games"><img src="./assets/comic/jump-games.svg" width="31%" alt="GAMES" /></a>
+  <a href="#projects-apps"><img src="./assets/comic/jump-apps.svg" width="31%" alt="WEB &amp; MOBILE" /></a>
+  <a href="#projects-automation"><img src="./assets/comic/jump-automation.svg" width="31%" alt="AUTOMATION" /></a>
+</p>
+
+<a name="projects-freelance"></a>
 <h3><img src="./assets/comic/freelance.svg" width="100%" alt="Freelance &amp; client work" /></h3>
 
 <p><img src="./assets/comic/file-01.svg" width="100%" alt="CATH-AIRE. Inventory and product management for an air-conditioning business, with searchable listings, stock tracking, and admin workflows. Stack: Next.js / Supabase." /></p>
 <p><img src="./assets/comic/file-02.svg" width="100%" alt="AuraDerm-AI. Mobile skincare app with image-based analysis, routine tracking, and ingredient checks. Stack: Flutter / REST APIs." /></p>
 
+<a name="projects-systems"></a>
 <h3><img src="./assets/comic/systems.svg" width="100%" alt="AI &amp; data systems" /></h3>
 
 <p><img src="./assets/comic/file-03.svg" width="100%" alt="BIMBY. Multimodal fraud-risk assessment for text and images, with scored results and explanations. Stack: Django / TypeScript." /></p>
 <p><a href="https://github.com/BeansDed/High-Scale-Company-Identity-Resolution-Engine"><img src="./assets/comic/file-04.svg" width="100%" alt="Company Identity Resolution Engine. Matches and consolidates company records through a TypeScript API. Stack: TypeScript / Docker / Prometheus. Open repository." /></a></p>
 
+<a name="projects-games"></a>
 <h3><img src="./assets/comic/games.svg" width="100%" alt="Games &amp; game websites" /></h3>
 
 <p><img src="./assets/comic/file-05.svg" width="100%" alt="LURK. Game project. Gameplay details are not listed yet." /></p>
 <p><a href="https://github.com/BeansDed/ArcaneConquestWebsite"><img src="./assets/comic/file-06.svg" width="100%" alt="Arcane Conquest. Fantasy RPG companion site with character, map, and feature pages. Stack: HTML / CSS / JavaScript. Open repository." /></a></p>
 
+<a name="projects-apps"></a>
 <h3><img src="./assets/comic/apps.svg" width="100%" alt="Web &amp; mobile apps" /></h3>
 
 <p><a href="https://github.com/chiyarrih/Publico_FrontEnd"><img src="./assets/comic/file-07.svg" width="100%" alt="Publico. Civic transparency dashboard for reporting and issue tracking. Stack: TypeScript. Open repository." /></a></p>
@@ -39,6 +51,7 @@ I build web and mobile applications, APIs, and database-backed systems. I’m es
 <p><a href="https://github.com/BeansDed/Weather-app"><img src="./assets/comic/file-10.svg" width="100%" alt="Weather App. City search and a five-day weather forecast. Stack: JavaScript. Open repository." /></a></p>
 <p><a href="https://github.com/BeansDed/SkillForge"><img src="./assets/comic/file-11.svg" width="100%" alt="SkillForge. Gamified learning app with XP, streaks, and leaderboards. Stack: Next.js / Prisma / PostgreSQL. Open repository." /></a></p>
 
+<a name="projects-automation"></a>
 <h3><img src="./assets/comic/automation.svg" width="100%" alt="Media automation" /></h3>
 
 <p><img src="./assets/comic/file-12.svg" width="100%" alt="Reddit-to-Shorts Pipeline. Converts long Reddit stories into segmented, subtitled short videos. Stack: Python / FFmpeg." /></p>

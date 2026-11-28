@@ -10,4 +10,8 @@
 <g fill="#080808" font-family="Arial,sans-serif" font-size="21" font-weight="600"><text x="26" y="101">Gamified learning app with XP, streaks, and</text><text x="26" y="127">leaderboards.</text></g>
 <text x="26" y="160" fill="#080808" font-family="monospace" font-weight="bold" font-size="16">NEXT.JS / PRISMA / POSTGRESQL</text>
 <path fill="#080808" d="M466 142h140l-7 34-140 1z"/><text x="475" y="164" fill="#F4F1E8" font-family="monospace" font-weight="bold" font-size="15">REPOSITORY ↗</text>
+<g transform="translate(593 14) scale(1.18)">
+  <path fill="#D71920" stroke="#080808" stroke-width="2" d="M-4 1 34-3l-2 36-39 2z"/>
+  <path d="M3 6h10v20H3zM15 6h10v20H15zM7 11h3m9 0h3" fill="none" stroke="#F4F1E8" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="bevel"/>
+</g>
 </svg>
