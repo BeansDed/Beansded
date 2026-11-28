@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://beansded.github.io/Porfortlio/"><img src="./assets/comic/button-portfolio.svg" width="29%" alt="PORTFOLIO" /></a>
-  <a href="#project-archive"><img src="./assets/comic/button-projects.svg" width="29%" alt="PROJECTS" /></a>
-  <a href="https://linkedin.com/in/ardre-malonzo-39ba98297"><img src="./assets/comic/button-linkedin.svg" width="29%" alt="LINKEDIN" /></a>
+  <a href="https://beansded.github.io/Porfortlio/"><img src="./assets/comic/button-portfolio.svg" width="46%" alt="PORTFOLIO" /></a>
+  <a href="#project-archive"><img src="./assets/comic/button-projects.svg" width="46%" alt="PROJECTS" /></a>
+  <a href="#profile-loadout"><img src="./assets/comic/button-tools.svg" width="46%" alt="LOADOUT" /></a>
+  <a href="#profile-contact"><img src="./assets/comic/button-contact.svg" width="46%" alt="CONTACT" /></a>
 </p>
 
 <h2><img src="./assets/comic/focus.svg" width="100%" alt="Current focus" /></h2>
@@ -17,32 +18,33 @@ I build web and mobile applications, APIs, and database-backed systems. I’m es
 
 <h3><img src="./assets/comic/freelance.svg" width="100%" alt="Freelance &amp; client work" /></h3>
 
-- **CATH-AIRE** — Inventory and product management for an air-conditioning business, with searchable listings, stock tracking, and admin workflows. `Next.js` `Supabase`
-- **AuraDerm-AI** — Mobile skincare app with image-based analysis, routine tracking, and ingredient checks. `Flutter` `REST APIs`
+<p><img src="./assets/comic/file-01.svg" width="100%" alt="CATH-AIRE. Inventory and product management for an air-conditioning business, with searchable listings, stock tracking, and admin workflows. Stack: Next.js / Supabase." /></p>
+<p><img src="./assets/comic/file-02.svg" width="100%" alt="AuraDerm-AI. Mobile skincare app with image-based analysis, routine tracking, and ingredient checks. Stack: Flutter / REST APIs." /></p>
 
 <h3><img src="./assets/comic/systems.svg" width="100%" alt="AI &amp; data systems" /></h3>
 
-- **BIMBY** — Multimodal fraud-risk assessment for text and images, with scored results and explanations. `Django` `TypeScript`
-- **[Company Identity Resolution Engine](https://github.com/BeansDed/High-Scale-Company-Identity-Resolution-Engine)** — Matches and consolidates company records through a TypeScript API. `TypeScript` `Docker` `Prometheus`
+<p><img src="./assets/comic/file-03.svg" width="100%" alt="BIMBY. Multimodal fraud-risk assessment for text and images, with scored results and explanations. Stack: Django / TypeScript." /></p>
+<p><a href="https://github.com/BeansDed/High-Scale-Company-Identity-Resolution-Engine"><img src="./assets/comic/file-04.svg" width="100%" alt="Company Identity Resolution Engine. Matches and consolidates company records through a TypeScript API. Stack: TypeScript / Docker / Prometheus. Open repository." /></a></p>
 
 <h3><img src="./assets/comic/games.svg" width="100%" alt="Games &amp; game websites" /></h3>
 
-- **LURK** — Game project. Gameplay details are not listed yet.
-- **[Arcane Conquest](https://github.com/BeansDed/ArcaneConquestWebsite)** — Fantasy RPG companion site with character, map, and feature pages. `HTML` `CSS` `JavaScript`
+<p><img src="./assets/comic/file-05.svg" width="100%" alt="LURK. Game project. Gameplay details are not listed yet." /></p>
+<p><a href="https://github.com/BeansDed/ArcaneConquestWebsite"><img src="./assets/comic/file-06.svg" width="100%" alt="Arcane Conquest. Fantasy RPG companion site with character, map, and feature pages. Stack: HTML / CSS / JavaScript. Open repository." /></a></p>
 
 <h3><img src="./assets/comic/apps.svg" width="100%" alt="Web &amp; mobile apps" /></h3>
 
-- **[Publico](https://github.com/chiyarrih/Publico_FrontEnd)** — Civic transparency dashboard for reporting and issue tracking. `TypeScript`
-- **[SIDEQUEST](https://github.com/BeansDed/SIDEQUEST)** — Café discovery with reviews, quests, XP, and admin tools. `Expo` `Supabase`
-- **[PetPal](https://github.com/BeansDed/PetPal)** — Pet care app for reminders, veterinary records, and activity tracking. `Kotlin`
-- **[Weather App](https://github.com/BeansDed/Weather-app)** — City search and a five-day weather forecast. `JavaScript`
-- **[SkillForge](https://github.com/BeansDed/SkillForge)** — Gamified learning app with XP, streaks, and leaderboards. `Next.js` `Prisma` `PostgreSQL`
+<p><a href="https://github.com/chiyarrih/Publico_FrontEnd"><img src="./assets/comic/file-07.svg" width="100%" alt="Publico. Civic transparency dashboard for reporting and issue tracking. Stack: TypeScript. Open repository." /></a></p>
+<p><a href="https://github.com/BeansDed/SIDEQUEST"><img src="./assets/comic/file-08.svg" width="100%" alt="SIDEQUEST. Café discovery with reviews, quests, XP, and admin tools. Stack: Expo / Supabase. Open repository." /></a></p>
+<p><a href="https://github.com/BeansDed/PetPal"><img src="./assets/comic/file-09.svg" width="100%" alt="PetPal. Pet care app for reminders, veterinary records, and activity tracking. Stack: Kotlin. Open repository." /></a></p>
+<p><a href="https://github.com/BeansDed/Weather-app"><img src="./assets/comic/file-10.svg" width="100%" alt="Weather App. City search and a five-day weather forecast. Stack: JavaScript. Open repository." /></a></p>
+<p><a href="https://github.com/BeansDed/SkillForge"><img src="./assets/comic/file-11.svg" width="100%" alt="SkillForge. Gamified learning app with XP, streaks, and leaderboards. Stack: Next.js / Prisma / PostgreSQL. Open repository." /></a></p>
 
 <h3><img src="./assets/comic/automation.svg" width="100%" alt="Media automation" /></h3>
 
-- **Reddit-to-Shorts Pipeline** — Converts long Reddit stories into segmented, subtitled short videos. `Python` `FFmpeg`
-- **In This Town** — Niche automation project. Workflow details are not listed yet.
+<p><img src="./assets/comic/file-12.svg" width="100%" alt="Reddit-to-Shorts Pipeline. Converts long Reddit stories into segmented, subtitled short videos. Stack: Python / FFmpeg." /></p>
+<p><img src="./assets/comic/file-13.svg" width="100%" alt="In This Town. Niche automation project. Workflow details are not listed yet." /></p>
 
+<a name="profile-loadout"></a>
 <h2><img src="./assets/comic/tools.svg" width="100%" alt="Tools I use" /></h2>
 
 - **Frontend & mobile** — React, Next.js, TypeScript, Flutter
@@ -56,11 +58,12 @@ I build web and mobile applications, APIs, and database-backed systems. I’m es
   <img width="49%" src="./assets/generated/top-langs.svg" alt="Language breakdown for public repositories" />
 </p>
 
+<a name="profile-contact"></a>
 <h2><img src="./assets/comic/contact.svg" width="100%" alt="Contact" /></h2>
 
 I’m open to paid software development and technical IT support opportunities.
 
 <p>
-  <a href="mailto:malonzoardre3@gmail.com"><img src="./assets/comic/button-email.svg" width="29%" alt="EMAIL" /></a>
-  <a href="https://linkedin.com/in/ardre-malonzo-39ba98297"><img src="./assets/comic/button-linkedin.svg" width="29%" alt="LINKEDIN" /></a>
+  <a href="mailto:malonzoardre3@gmail.com"><img src="./assets/comic/button-email.svg" width="46%" alt="EMAIL" /></a>
+  <a href="https://linkedin.com/in/ardre-malonzo-39ba98297"><img src="./assets/comic/button-linkedin.svg" width="46%" alt="LINKEDIN" /></a>
 </p>

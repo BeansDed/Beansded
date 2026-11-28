@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 211" role="img">
+<title>CATH-AIRE</title><desc>Inventory and product management for an air-conditioning business, with searchable listings, stock tracking, and admin workflows.</desc>
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#080808"/></pattern></defs>
+<path fill="#D71920" d="M7 10 640 0 625 203 0 211Z"/>
+<path fill="#F4F1E8" d="M12 17 629 8 614 195 5 202Z"/>
+<path fill="url(#dots)" d="M567 12 626 8 613 195 548 195Z"/>
+<path fill="#080808" d="M8 12 606 3 588 65 0 72Z"/>
+<text x="17" y="47" fill="#F4F1E8" font-family="monospace" font-size="19" font-weight="bold">01</text>
+<text x="63" y="47" fill="#F4F1E8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="34" font-weight="900">CATH-AIRE</text>
+<g fill="#080808" font-family="Arial,sans-serif" font-size="21" font-weight="600"><text x="26" y="101">Inventory and product management for an</text><text x="26" y="127">air-conditioning business, with searchable</text><text x="26" y="153">listings, stock tracking, and admin workflows.</text></g>
+<text x="26" y="186" fill="#080808" font-family="monospace" font-weight="bold" font-size="16">NEXT.JS / SUPABASE</text>
+
+</svg>

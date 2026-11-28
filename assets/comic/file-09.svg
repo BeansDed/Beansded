@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 185" role="img">
+<title>PetPal</title><desc>Pet care app for reminders, veterinary records, and activity tracking.</desc>
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#080808"/></pattern></defs>
+<path fill="#D71920" d="M7 10 640 0 625 177 0 185Z"/>
+<path fill="#F4F1E8" d="M12 17 629 8 614 169 5 176Z"/>
+<path fill="url(#dots)" d="M567 12 626 8 613 169 548 169Z"/>
+<path fill="#080808" d="M8 12 606 3 588 65 0 72Z"/>
+<text x="17" y="47" fill="#F4F1E8" font-family="monospace" font-size="19" font-weight="bold">09</text>
+<text x="63" y="47" fill="#F4F1E8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="34" font-weight="900">PETPAL</text>
+<g fill="#080808" font-family="Arial,sans-serif" font-size="21" font-weight="600"><text x="26" y="101">Pet care app for reminders, veterinary records,</text><text x="26" y="127">and activity tracking.</text></g>
+<text x="26" y="160" fill="#080808" font-family="monospace" font-weight="bold" font-size="16">KOTLIN</text>
+<path fill="#080808" d="M466 142h140l-7 34-140 1z"/><text x="475" y="164" fill="#F4F1E8" font-family="monospace" font-weight="bold" font-size="15">REPOSITORY ↗</text>
+</svg>
