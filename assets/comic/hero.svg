@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" role="img" aria-labelledby="title">
+  <title id="title">Ardre Malonzo · Full-stack developer · BeansDed</title>
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#080808"/></pattern>
+  </defs>
+  <path fill="#080808" d="M0 0h1080v320H0z"/>
+  <path fill="#D71920" d="M0 0h836L687 104l71-11-139 131 39-11-106 107H0z"/>
+  <path fill="#080808" opacity=".42" d="M0 1h42l474 249L173 0h34l309 250L352 0h42l122 250 16-250h37l-53 250L681 0h47L516 250l233-63-38 28-195 35L0 288v-35l516-3L0 95z"/>
+  <path fill="url(#dots)" d="M810 0h270v320H644l167-141-55 14L914 49z" opacity=".66"/>
+  <path fill="#F4F1E8" d="m0 292 193-24-11 17 194-32-41 27 305-37-102 44 542-18v51H0z"/>
+  <g transform="translate(42 38) rotate(-4)">
+    <path fill="#080808" d="m0 3 288-3-9 36L3 40Z"/>
+    <text x="14" y="27" fill="#F4F1E8" font-family="monospace" font-weight="bold" font-size="18">BEANSDED / PROJECT ARCHIVE</text>
+  </g>
+  <path fill="#080808" d="m36 96 691-12-35 155-663 6z"/>
+  <text x="53" y="185" fill="#D71920" font-family="Impact,Arial Black,Arial,sans-serif" font-size="72" font-weight="900" textLength="612" lengthAdjust="spacingAndGlyphs">ARDRE MALONZO</text>
+  <text x="48" y="178" fill="#F4F1E8" font-family="Impact,Arial Black,Arial,sans-serif" font-size="72" font-weight="900" textLength="612" lengthAdjust="spacingAndGlyphs">ARDRE MALONZO</text>
+  <text x="50" y="218" fill="#F4F1E8" font-family="monospace" font-size="21" font-weight="bold">FULL-STACK DEVELOPER</text>
+  <g transform="translate(776 62) rotate(7 117 94)">
+    <path fill="#D71920" d="M11 9 239 0l-11 185L0 190z"/>
+    <path fill="#F4F1E8" d="M20 23 222 14l-9 155-204 9z"/>
+    <path fill="url(#dots)" d="M20 23 222 14l-9 155-204 9z" opacity=".55"/>
+    <path fill="#080808" d="m33 48 169-12-8 81-161 9z"/>
+    <path fill="#F4F1E8" d="m47 54 141-9-6 61-135 8z"/>
+    <path fill="#D71920" d="m82 68-22 16 22 12 5-7-13-6 13-9zm32 0-13 27 8-1 13-27zm26-3-4 7 14 7-14 10 4 6 24-17z"/>
+    <path fill="#080808" d="m33 127 162-10 19 24-190 15z"/>
+    <path fill="#D71920" d="m53 135 121-8 8 8-136 11z"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180">
-<rect width="520" height="180" rx="14" fill="#0B1120" stroke="#334366"/>
-<path d="M0 0H166L142 26H0Z" fill="#1A1D3C"/>
-<rect x="18" y="18" width="5" height="34" rx="2" fill="#A89BFF"/>
-<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#EAF2FF">CODE SIGNATURE</text>
-<text x="36" y="70" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#7F90AF">public repositories // language mix</text>
-<g font-family="Arial,Helvetica,sans-serif" font-size="12"><circle cx="42" cy="104" r="5" fill="#6EE7FF"/><text x="55" y="109" fill="#EAF2FF">TypeScript 41%</text><circle cx="158" cy="104" r="5" fill="#A89BFF"/><text x="171" y="109" fill="#EAF2FF">CSS 19%</text><circle cx="274" cy="104" r="5" fill="#F5D58A"/><text x="287" y="109" fill="#EAF2FF">JavaScript 16%</text><circle cx="390" cy="104" r="5" fill="#74E7B2"/><text x="403" y="109" fill="#EAF2FF">HTML 11%</text><circle cx="42" cy="140" r="5" fill="#D79C7D"/><text x="55" y="145" fill="#EAF2FF">Python 3%</text><circle cx="158" cy="140" r="5" fill="#BE91FF"/><text x="171" y="145" fill="#EAF2FF">Rust 3%</text><circle cx="274" cy="140" r="5" fill="#67C8C3"/><text x="287" y="145" fill="#EAF2FF">Kotlin 3%</text><circle cx="390" cy="140" r="5" fill="#F0B86A"/><text x="403" y="145" fill="#EAF2FF">PLpgSQL 3%</text></g></svg>
+<rect width="520" height="180" rx="14" fill="#080808" stroke="#D71920"/>
+<path d="M0 0H166L142 26H0Z" fill="#D71920"/>
+<rect x="18" y="18" width="5" height="34" rx="2" fill="#F4F1E8"/>
+<text x="36" y="42" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#F4F1E8">CODE SIGNATURE</text>
+<text x="36" y="70" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#F4F1E8">public repositories // language mix</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="12"><circle cx="42" cy="104" r="5" fill="#F4F1E8"/><text x="55" y="109" fill="#F4F1E8">TypeScript 41%</text><circle cx="158" cy="104" r="5" fill="#F4F1E8"/><text x="171" y="109" fill="#F4F1E8">CSS 19%</text><circle cx="274" cy="104" r="5" fill="#F4F1E8"/><text x="287" y="109" fill="#F4F1E8">JavaScript 16%</text><circle cx="390" cy="104" r="5" fill="#F4F1E8"/><text x="403" y="109" fill="#F4F1E8">HTML 11%</text><circle cx="42" cy="140" r="5" fill="#F4F1E8"/><text x="55" y="145" fill="#F4F1E8">Python 3%</text><circle cx="158" cy="140" r="5" fill="#D71920"/><text x="171" y="145" fill="#F4F1E8">Rust 3%</text><circle cx="274" cy="140" r="5" fill="#F4F1E8"/><text x="287" y="145" fill="#F4F1E8">Kotlin 3%</text><circle cx="390" cy="140" r="5" fill="#D71920"/><text x="403" y="145" fill="#F4F1E8">PLpgSQL 3%</text></g></svg>

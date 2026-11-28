@@ -1,97 +1,60 @@
 <p align="center">
-  <img src="./assets/v8/hero.svg" alt="BeansArdre astral archive profile" width="100%" />
+  <img src="./assets/comic/hero.svg" alt="Ardre Malonzo, full-stack developer. Project archive for software, systems, and games." width="100%" />
 </p>
 
 <p align="center">
-  <b>ARDRE</b> &nbsp; • &nbsp; Full-Stack Developer &nbsp; • &nbsp; Game Systems &nbsp; • &nbsp; AI / 3D
+  <a href="https://beansded.github.io/Porfortlio/"><b>Open portfolio</b></a> ·
+  <a href="#-project-archive"><b>Browse projects</b></a> ·
+  <a href="https://linkedin.com/in/ardre-malonzo-39ba98297"><b>LinkedIn</b></a>
 </p>
 
-<p align="center">
-  <sub>Original sci-fi RPG / astral archive theme — clean enough to read, game-like enough to feel like mine.</sub>
+## ✦ Current focus
+
+I build web and mobile applications, APIs, and database-backed systems. I’m especially interested in automation and game-inspired interfaces that make software easier to explore.
+
+## ✦ Project archive
+
+### Freelance & client work
+
+- **CATH-AIRE** — Inventory and product management for an air-conditioning business, with searchable listings, stock tracking, and admin workflows. `Next.js` `Supabase`
+- **AuraDerm-AI** — Mobile skincare app with image-based analysis, routine tracking, and ingredient checks. `Flutter` `REST APIs`
+
+### AI & data systems
+
+- **BIMBY** — Multimodal fraud-risk assessment for text and images, with scored results and explanations. `Django` `TypeScript`
+- **[Company Identity Resolution Engine](https://github.com/BeansDed/High-Scale-Company-Identity-Resolution-Engine)** — Matches and consolidates company records through a TypeScript API. `TypeScript` `Docker` `Prometheus`
+
+### Games & game websites
+
+- **LURK** — Game project. Gameplay details are not listed yet.
+- **[Arcane Conquest](https://github.com/BeansDed/ArcaneConquestWebsite)** — Fantasy RPG companion site with character, map, and feature pages. `HTML` `CSS` `JavaScript`
+
+### Web & mobile apps
+
+- **[Publico](https://github.com/chiyarrih/Publico_FrontEnd)** — Civic transparency dashboard for reporting and issue tracking. `TypeScript`
+- **[SIDEQUEST](https://github.com/BeansDed/SIDEQUEST)** — Café discovery with reviews, quests, XP, and admin tools. `Expo` `Supabase`
+- **[PetPal](https://github.com/BeansDed/PetPal)** — Pet care app for reminders, veterinary records, and activity tracking. `Kotlin`
+- **[Weather App](https://github.com/BeansDed/Weather-app)** — City search and a five-day weather forecast. `JavaScript`
+- **[SkillForge](https://github.com/BeansDed/SkillForge)** — Gamified learning app with XP, streaks, and leaderboards. `Next.js` `Prisma` `PostgreSQL`
+
+### Media automation
+
+- **Reddit-to-Shorts Pipeline** — Converts long Reddit stories into segmented, subtitled short videos. `Python` `FFmpeg`
+- **In This Town** — Niche automation project. Workflow details are not listed yet.
+
+## ✦ Tools I use
+
+- **Frontend & mobile** — React, Next.js, TypeScript, Flutter
+- **Backend & data** — Python, Django, FastAPI, Node.js, PostgreSQL, Supabase
+- **Testing & delivery** — Playwright, GitHub Actions, Docker
+
+## ✦ GitHub activity
+
+<p>
+  <img width="49%" src="./assets/generated/profile-stats.svg" alt="Public repositories, stars, and followers" />
+  <img width="49%" src="./assets/generated/top-langs.svg" alt="Language breakdown for public repositories" />
 </p>
 
----
+## ✦ Contact
 
-## ✦ CURRENT FOCUS
-
-<p align="center">
-  Building full-stack systems, game-flavored interfaces, automation tools, and AI experiments while sharpening backend architecture, databases, and deployment.
-</p>
-
----
-
-## ✦ MISSION ARCHIVE
-
-### Featured public work
-
-**[Arcane Conquest Website](https://github.com/BeansDed/ArcaneConquestWebsite)** — fantasy RPG-style web experience with custom UI, character interactions, maps, and game-themed presentation.  
-`HTML` `CSS` `JavaScript`
-
-**[LUMINA_SORT](https://github.com/BeansDed/LUMINA_SORT)** — algorithmic image-processing engine that uses sorting algorithms to create glitch-style visuals without generative AI.  
-`Python` `Django` `NumPy`
-
-**[High-Scale Company Identity Resolution Engine](https://github.com/BeansDed/High-Scale-Company-Identity-Resolution-Engine)** — TypeScript project exploring company identity matching and resolution at scale.  
-`TypeScript`
-
-**[SkillForge](https://github.com/BeansDed/SkillForge)** — gamified learning platform with authentication, progression, server actions, and PostgreSQL-backed data.  
-`Next.js` `TypeScript` `Prisma` `PostgreSQL`
-
-**[Irminsul / Hoyoverse Lore](https://github.com/BeansDed/Hoyoverse-Lore)** — AI/retrieval experiment for exploring large connected game-lore universes.  
-`TypeScript` `AI / Retrieval`
-
-**[PetPal](https://github.com/BeansDed/PetPal)** — cross-platform pet-care project for reminders, records, and activity tracking.  
-`Kotlin`
-
-<details>
-<summary><b>✦ MORE WORK</b></summary>
-
-<br/>
-
-**[Portfolio](https://github.com/BeansDed/Porfortlio)** — personal portfolio and project case studies.  
-`Web` `Frontend` `Project Showcase`
-
-**[Weather App](https://github.com/BeansDed/Weather-app)** — minimal weather dashboard with city search and forecast features.  
-`JavaScript`
-
-</details>
-
----
-
-## ✦ DATA BANK
-
-<p align="center">
-  <img width="49%" src="./assets/generated/profile-stats.svg" alt="BeansDed astral GitHub snapshot" />
-  <img width="49%" src="./assets/generated/top-langs.svg" alt="BeansDed code signature" />
-</p>
-
-<p align="center">
-  <sub>Generated inside this repository and refreshed by GitHub Actions.</sub>
-</p>
-
----
-
-## ✦ RELIC LOADOUT
-
-<p align="center">
-  <img src="./assets/v8/loadout.svg" alt="BeansArdre technology loadout" width="100%" />
-</p>
-
----
-
-## ✦ MILESTONES
-
-<p align="center">
-  <img src="./assets/v8/achievements.svg" alt="BeansArdre completed milestones" width="100%" />
-</p>
-
----
-
-## ✦ ARCHIVE RECORD
-
-<p align="center">
-  <img src="./assets/v8/save-file.svg" alt="BeansArdre developer archive record" width="100%" />
-</p>
-
-<p align="center">
-  <b>BUILD // BREAK // DEBUG // RESPAWN</b>
-</p>
+I’m open to paid software development and technical IT support opportunities. [Email me](mailto:malonzoardre3@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/ardre-malonzo-39ba98297).
