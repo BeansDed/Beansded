@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224">
+  <title>Ardre Malonzo — Full-stack developer</title>
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#F4F1E8"/>
+    </pattern>
+  </defs>
+  <path fill="#D71920" d="M0 0h760v224H0z"/>
+  <path fill="#080808" d="M110 0h39l90 147L229 0h28l-18 147L362 0h51L239 147 499 0h53L239 147 0 94V65l239 82L0 7V0h38l201 147z" opacity=".38"/>
+  <path fill="#080808" d="M729 0h31v224H479l97-62-26 5z"/>
+  <path fill="url(#dots)" d="M657 0h103v119l-122 37 42-63-53 14z" opacity=".62"/>
+  <path fill="#F4F1E8" d="M0 213l180-44-17 23 234-61-22 27 221-41-7 16 171-28v10L0 224z"/>
+  <g transform="translate(27 49) rotate(-4)">
+    <path fill="#F4F1E8" d="m3-4 576-8-12 111L0 113z"/>
+    <path fill="#080808" d="m11 1 564-8-15 99-554 15z"/>
+    <text x="22" y="79" fill="#D71920" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="66" textLength="511" lengthAdjust="spacingAndGlyphs">ARDRE MALONZO</text>
+    <text x="18" y="74" fill="#F4F1E8" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="66" textLength="511" lengthAdjust="spacingAndGlyphs">ARDRE MALONZO</text>
+  </g>
+  <g transform="translate(92 158) rotate(-5)">
+    <path fill="#080808" d="m0 0 385-4-10 38L8 41z"/>
+    <text x="21" y="25" fill="#F4F1E8" font-family="monospace" font-weight="bold" font-size="22" letter-spacing="1">FULL-STACK DEVELOPER</text>
+  </g>
+  <path fill="#D71920" stroke="#080808" stroke-width="5" d="m650 50 12 41 47-22-16 40 38 11-43 17 9 42-41-26-31 31-5-40-43 1 31-27-25-28 43 5z"/>
+  <path fill="#F4F1E8" d="m649 76 10 28 32-16-12 28 25 8-30 10 6 28-25-18-20 22-3-28-29 1 21-16-17-19 27 3z"/>
+</svg>

@@ -1,11 +1,5 @@
-# Ardre Malonzo
+<h1><img src="./assets/comic/profile-cover.svg" width="100%" alt="Ardre Malonzo | Full-stack developer" /></h1>
 
-![Crimson and black comic nameplate with a white starburst](./assets/comic/profile-nameplate.svg)
+I’m a freelance software developer based in the Philippines. I build web and mobile apps, APIs, and automation tools with TypeScript, Python, and PostgreSQL.
 
-I’m a freelance software developer in the Philippines. I build web and mobile apps, APIs, and tools that automate repetitive work.
-
-**Tools I work with** · TypeScript, Python, and PostgreSQL
-
-I’m open to software development opportunities.
-
-[Website](https://beansded.github.io/Porfortlio/) · [LinkedIn](https://linkedin.com/in/ardre-malonzo-39ba98297) · [Email](mailto:malonzoardre3@gmail.com)
+**Open to software development opportunities.** [Portfolio](https://beansded.github.io/Porfortlio/) · [LinkedIn](https://linkedin.com/in/ardre-malonzo-39ba98297) · [Email](mailto:malonzoardre3@gmail.com)
