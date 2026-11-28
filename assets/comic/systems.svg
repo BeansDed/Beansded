@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 65">
+<title>AI &amp; data systems</title>
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#080808"/></pattern></defs>
+<path fill="#D71920" d="M0 0H840V54L0 65Z"/>
+<path fill="#080808" d="M0 0H205L155 61H0Z"/>
+<path fill="#F4F1E8" d="M45 8l697 -5-32 45L38 62Z"/>
+<path fill="url(#dots)" d="M693 0h147v55l-182 8z"/>
+<path fill="#080808" d="m782 14.3 7 12 17 1-11 10 2 17-15-8-15 8 3-17-12-10 17-1z"/>
+<text x="13" y="43" fill="#F4F1E8" font-family="Arial,sans-serif" font-size="25" font-weight="900">B</text>
+
+<text x="64" y="43" fill="#080808" font-family="Impact,Arial Black,Arial,sans-serif" font-size="27" font-weight="900">AI &amp; DATA SYSTEMS</text>
+</svg>

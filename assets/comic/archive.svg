@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112">
+<title>Project archive</title>
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#080808"/></pattern></defs>
+<path fill="#D71920" d="M0 0H840V101L0 112Z"/>
+<path fill="#080808" d="M0 0H300L245 108H0Z"/>
+<path fill="#F4F1E8" d="M87 8l661 -5-32 92L66 109Z"/>
+<path fill="url(#dots)" d="M693 0h147v102l-182 8z"/>
+<path fill="#080808" d="m782 24.64 7 12 17 1-11 10 2 17-15-8-15 8 3-17-12-10 17-1z"/>
+<text x="15" y="72" fill="#F4F1E8" font-family="Arial,sans-serif" font-size="43" font-weight="900">02</text>
+<text x="102" y="42" fill="#080808" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3">PROJECT SELECT</text>
+<text x="96" y="87" fill="#080808" font-family="Impact,Arial Black,Arial,sans-serif" font-size="45" font-weight="900">PROJECT ARCHIVE</text>
+</svg>
