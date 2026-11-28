@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 196">
+  <title>BeansDed comic nameplate</title>
+  <defs>
+    <pattern id="halftone" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#F4F1E8"/>
+    </pattern>
+  </defs>
+  <path fill="#080808" d="M0 0h760v196H0z"/>
+  <path fill="#D71920" d="M0 0h760v74l-114 30 28-30-160 47 29-27L0 182z"/>
+  <path fill="url(#halftone)" d="M532 0h228v82l-209 49 38-40-80 20z" opacity=".66"/>
+  <path fill="#080808" d="m27 43 553-28-35 122-518 27z"/>
+  <path fill="#F4F1E8" d="m0 184 237-40-32 25 326-58-42 32 271-52v14L0 196z"/>
+  <path fill="#D71920" d="m631 49 15 44 47-24-13 38 46 13-45 16 12 41-46-24-28 30-3-38-48 5 31-31-29-28 43 4z"/>
+  <path fill="#F4F1E8" d="m637 76 11 30 33-14-13 28 29 9-31 7 7 26-28-14-18 19-2-29-31 3 22-20-19-18 28 4z"/>
+  <text x="49" y="116" font-family="Impact, Arial Black, Arial, sans-serif" font-weight="900" font-size="69" fill="#D71920" textLength="390" lengthAdjust="spacingAndGlyphs">BEANSDED</text>
+  <text x="44" y="110" font-family="Impact, Arial Black, Arial, sans-serif" font-weight="900" font-size="69" fill="#F4F1E8" textLength="390" lengthAdjust="spacingAndGlyphs">BEANSDED</text>
+  <text x="48" y="140" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="1.2" fill="#F4F1E8">FULL-STACK DEVELOPER</text>
+</svg>
